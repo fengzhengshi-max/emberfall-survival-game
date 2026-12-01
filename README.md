@@ -1,5 +1,11 @@
 # Emberfall — Last Light of the Hollow
 
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/fengzhengshi-max/emberfall-survival-game/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/fengzhengshi-max/emberfall-survival-game/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+
+Built for the [make.fun bounty “Make the best survival game”](https://make.fun/bounty/best-survival-game-20261130-2200) ($100).
+
 A 2D top-down survival game. You are the last survivor in a hollow
 ringed by dark woods. Chop wood and stone by day, pick berries, light a
 campfire and raise walls before dark — because at night the wolves come.
